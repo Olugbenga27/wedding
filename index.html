@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauntrease & Olugbenga - Wedding Album</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="hero">
+        <div class="hero-background">
+            <div class="floating-particles"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="couple-names">Mauntrease & Olugbenga</h1>
+            <p class="tagline">Forever Begins Here</p>
+            <button class="enter-btn" onclick="scrollToGallery()">Enter Gallery</button>
+        </div>
+    </header>
+
+    <section id="love-story">
+        <h2>Our Love Story</h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <img src="images/WhatsApp Image 2026-03-26 at 09.30.20.jpeg" alt="First Meeting">
+                    <h3>First Meeting</h3>
+                    <p>The day our paths crossed and our hearts knew.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <img src="images/WhatsApp Image 2026-03-26 at 10.01.00.jpeg" alt="Traditional Ceremony">
+                    <h3>Traditional Ceremony</h3>
+                    <p>Celebrating our union in beautiful tradition.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <img src="images/WhatsApp Image 2026-03-26 at 15.58.11.jpeg" alt="White Wedding">
+                    <h3>White Wedding</h3>
+                    <p>A magical moment under the stars.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-content">
+                    <img src="images/WhatsApp Image 2026-03-27 at 21.46.09.jpeg" alt="Reception">
+                    <h3>Reception Celebration</h3>
+                    <p>The beginning of our forever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="photo-gallery">
+        <h2>Photo Gallery</h2>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="engagement">Engagement</button>
+            <button class="filter-btn" data-filter="traditional">Traditional</button>
+            <button class="filter-btn" data-filter="white">White Wedding</button>
+            <button class="filter-btn" data-filter="reception">Reception</button>
+        </div>
+        <div class="gallery-grid">
+            <!-- Engagement Photos -->
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.20.jpeg" alt="Engagement Photo 1">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.20 (1).jpeg" alt="Engagement Photo 2">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.20 (2).jpeg" alt="Engagement Photo 3">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.20 (3).jpeg" alt="Engagement Photo 4">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.21.jpeg" alt="Engagement Photo 5">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.21 (1).jpeg" alt="Engagement Photo 6">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.21 (2).jpeg" alt="Engagement Photo 7">
+            </div>
+            <div class="gallery-item" data-category="engagement">
+                <img src="images/WhatsApp Image 2026-03-26 at 09.30.21 (3).jpeg" alt="Engagement Photo 8">
+            </div>
+
+            <!-- Traditional Ceremony Photos -->
+            <div class="gallery-item" data-category="traditional">
+                <img src="images/WhatsApp Image 2026-03-26 at 10.01.00.jpeg" alt="Traditional Photo 1">
+            </div>
+            <div class="gallery-item" data-category="traditional">
+                <img src="images/WhatsApp Image 2026-03-26 at 10.01.00 (1).jpeg" alt="Traditional Photo 2">
+            </div>
+            <div class="gallery-item" data-category="traditional">
+                <img src="images/WhatsApp Image 2026-03-26 at 10.01.00 (2).jpeg" alt="Traditional Photo 3">
+            </div>
+            <div class="gallery-item" data-category="traditional">
+                <img src="images/WhatsApp Image 2026-03-26 at 10.01.00 (3).jpeg" alt="Traditional Photo 4">
+            </div>
+            <div class="gallery-item" data-category="traditional">
+                <img src="images/WhatsApp Image 2026-03-26 at 10.01.00 (4).jpeg" alt="Traditional Photo 5">
+            </div>
+
+            <!-- White Wedding Photos -->
+            <div class="gallery-item" data-category="white">
+                <img src="images/WhatsApp Image 2026-03-26 at 15.58.11.jpeg" alt="White Wedding Photo 1">
+            </div>
+            <div class="gallery-item" data-category="white">
+                <img src="images/WhatsApp Image 2026-03-26 at 15.58.12.jpeg" alt="White Wedding Photo 2">
+            </div>
+            <div class="gallery-item" data-category="white">
+                <img src="images/WhatsApp Image 2026-03-26 at 15.58.12 (1).jpeg" alt="White Wedding Photo 3">
+            </div>
+            <div class="gallery-item" data-category="white">
+                <img src="images/WhatsApp Image 2026-03-26 at 15.58.12 (2).jpeg" alt="White Wedding Photo 4">
+            </div>
+
+            <!-- Reception Photos -->
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09.jpeg" alt="Reception Photo 1">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (1).jpeg" alt="Reception Photo 2">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (2).jpeg" alt="Reception Photo 3">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (3).jpeg" alt="Reception Photo 4">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (4).jpeg" alt="Reception Photo 5">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (5).jpeg" alt="Reception Photo 6">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (6).jpeg" alt="Reception Photo 7">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.09 (7).jpeg" alt="Reception Photo 8">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10.jpeg" alt="Reception Photo 9">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (1).jpeg" alt="Reception Photo 10">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (2).jpeg" alt="Reception Photo 11">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (3).jpeg" alt="Reception Photo 12">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (4).jpeg" alt="Reception Photo 13">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (5).jpeg" alt="Reception Photo 14">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (6).jpeg" alt="Reception Photo 15">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (7).jpeg" alt="Reception Photo 16">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.10 (8).jpeg" alt="Reception Photo 17">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11.jpeg" alt="Reception Photo 18">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (1).jpeg" alt="Reception Photo 19">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (2).jpeg" alt="Reception Photo 20">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (3).jpeg" alt="Reception Photo 21">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (4).jpeg" alt="Reception Photo 22">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (5).jpeg" alt="Reception Photo 23">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (6).jpeg" alt="Reception Photo 24">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (7).jpeg" alt="Reception Photo 25">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.11 (8).jpeg" alt="Reception Photo 26">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12.jpeg" alt="Reception Photo 27">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (1).jpeg" alt="Reception Photo 28">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (2).jpeg" alt="Reception Photo 29">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (3).jpeg" alt="Reception Photo 30">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (4).jpeg" alt="Reception Photo 31">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (5).jpeg" alt="Reception Photo 32">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (6).jpeg" alt="Reception Photo 33">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.12 (7).jpeg" alt="Reception Photo 34">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13.jpeg" alt="Reception Photo 35">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (1).jpeg" alt="Reception Photo 36">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (2).jpeg" alt="Reception Photo 37">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (3).jpeg" alt="Reception Photo 38">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (4).jpeg" alt="Reception Photo 39">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (5).jpeg" alt="Reception Photo 40">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (6).jpeg" alt="Reception Photo 41">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.13 (7).jpeg" alt="Reception Photo 42">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14.jpeg" alt="Reception Photo 43">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (1).jpeg" alt="Reception Photo 44">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (2).jpeg" alt="Reception Photo 45">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (3).jpeg" alt="Reception Photo 46">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (4).jpeg" alt="Reception Photo 47">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (5).jpeg" alt="Reception Photo 48">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (6).jpeg" alt="Reception Photo 49">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.14 (7).jpeg" alt="Reception Photo 50">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15.jpeg" alt="Reception Photo 51">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (1).jpeg" alt="Reception Photo 52">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (2).jpeg" alt="Reception Photo 53">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (3).jpeg" alt="Reception Photo 54">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (4).jpeg" alt="Reception Photo 55">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (5).jpeg" alt="Reception Photo 56">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.15 (6).jpeg" alt="Reception Photo 57">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16.jpeg" alt="Reception Photo 58">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (1).jpeg" alt="Reception Photo 59">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (2).jpeg" alt="Reception Photo 60">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (3).jpeg" alt="Reception Photo 61">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (4).jpeg" alt="Reception Photo 62">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (5).jpeg" alt="Reception Photo 63">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (6).jpeg" alt="Reception Photo 64">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.16 (7).jpeg" alt="Reception Photo 65">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17.jpeg" alt="Reception Photo 66">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (1).jpeg" alt="Reception Photo 67">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (2).jpeg" alt="Reception Photo 68">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (3).jpeg" alt="Reception Photo 69">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (4).jpeg" alt="Reception Photo 70">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (5).jpeg" alt="Reception Photo 71">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.17 (6).jpeg" alt="Reception Photo 72">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18.jpeg" alt="Reception Photo 73">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18 (1).jpeg" alt="Reception Photo 74">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18 (2).jpeg" alt="Reception Photo 75">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18 (3).jpeg" alt="Reception Photo 76">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18 (4).jpeg" alt="Reception Photo 77">
+            </div>
+            <div class="gallery-item" data-category="reception">
+                <img src="images/WhatsApp Image 2026-03-27 at 21.46.18 (5).jpeg" alt="Reception Photo 78">
+            </div>
+        </div>
+    </section>
+
+    <section id="highlight-slider">
+        <h2>Highlights</h2>
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide">
+                    <img src="images/WhatsApp Image 2026-03-26 at 09.30.20.jpeg" alt="Highlight 1">
+                    <div class="slide-caption">Our engagement celebration</div>
+                </div>
+                <div class="slide">
+                    <img src="images/WhatsApp Image 2026-03-26 at 10.01.00.jpeg" alt="Highlight 2">
+                    <div class="slide-caption">Traditional ceremony</div>
+                </div>
+                <div class="slide">
+                    <img src="images/WhatsApp Image 2026-03-26 at 15.58.11.jpeg" alt="Highlight 3">
+                    <div class="slide-caption">White wedding vows</div>
+                </div>
+                <div class="slide">
+                    <img src="images/WhatsApp Image 2026-03-27 at 21.46.09.jpeg" alt="Highlight 4">
+                    <div class="slide-caption">Reception celebration</div>
+                </div>
+            </div>
+            <button class="prev-btn">&lt;</button>
+            <button class="next-btn">&gt;</button>
+        </div>
+        <button class="autoplay-toggle" onclick="toggleAutoplay()">Autoplay</button>
+    </section>
+
+    <section id="guest-messages">
+        <h2>Guest Messages</h2>
+        <form id="message-form">
+            <input type="text" id="guest-name" placeholder="Your Name" required>
+            <textarea id="guest-message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="messages-display"></div>
+    </section>
+
+    <section id="final-section">
+        <h2>Thank you for celebrating our love</h2>
+        <div class="floating-elements"></div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <button class="lightbox-prev">&lt;</button>
+        <button class="lightbox-next">&gt;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
